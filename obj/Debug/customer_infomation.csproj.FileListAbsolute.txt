@@ -1,0 +1,13 @@
+D:\C#_32_41\customer\customer_infomation\customer_infomation\bin\Debug\customer_infomation.exe.config
+D:\C#_32_41\customer\customer_infomation\customer_infomation\bin\Debug\customer_infomation.exe
+D:\C#_32_41\customer\customer_infomation\customer_infomation\bin\Debug\customer_infomation.pdb
+D:\C#_32_41\customer\customer_infomation\customer_infomation\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\C#_32_41\customer\customer_infomation\customer_infomation\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\C#_32_41\customer\customer_infomation\customer_infomation\obj\Debug\customer_infomation.csproj.AssemblyReference.cache
+D:\C#_32_41\customer\customer_infomation\customer_infomation\obj\Debug\customer_infomation.Form1.resources
+D:\C#_32_41\customer\customer_infomation\customer_infomation\obj\Debug\customer_infomation.Properties.Resources.resources
+D:\C#_32_41\customer\customer_infomation\customer_infomation\obj\Debug\customer_infomation.csproj.GenerateResource.cache
+D:\C#_32_41\customer\customer_infomation\customer_infomation\obj\Debug\customer_infomation.csproj.CoreCompileInputs.cache
+D:\C#_32_41\customer\customer_infomation\customer_infomation\obj\Debug\customer.B0043363.Up2Date
+D:\C#_32_41\customer\customer_infomation\customer_infomation\obj\Debug\customer_infomation.exe
+D:\C#_32_41\customer\customer_infomation\customer_infomation\obj\Debug\customer_infomation.pdb
